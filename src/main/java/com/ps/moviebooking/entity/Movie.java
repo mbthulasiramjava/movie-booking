@@ -1,5 +1,5 @@
 
-package com.xyz.moviebooking.entity;
+package com.ps.moviebooking.entity;
 
 import javax.persistence.*;
 

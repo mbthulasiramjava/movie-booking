@@ -1,8 +1,9 @@
 
-package com.xyz.moviebooking.controller;
+package com.ps.moviebooking.controller;
 
-import com.xyz.moviebooking.dto.ShowResponse;
-import com.xyz.moviebooking.service.BrowseService;
+import com.ps.moviebooking.dto.ShowResponse;
+import com.ps.moviebooking.service.BrowseService;
+
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.*;
 

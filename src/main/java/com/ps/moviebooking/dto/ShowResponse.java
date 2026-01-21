@@ -1,5 +1,5 @@
 
-package com.xyz.moviebooking.dto;
+package com.ps.moviebooking.dto;
 
 import java.time.LocalTime;
 
